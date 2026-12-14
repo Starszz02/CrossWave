@@ -142,4 +142,4 @@ cd android-app
 
 ## License
 
-Copyright (c) 2026 Eswar Dinesh — Licensed under the [MIT License](LICENSE).
+Copyright (c) 2026 Starszz02 — Licensed under the [MIT License](LICENSE).
