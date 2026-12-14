@@ -1,0 +1,12 @@
+﻿__pycache__/
+*.py[cod]
+*.log
+.gradle/
+**/build/
+local.properties
+*.iml
+.idea/
+.DS_Store
+
+windows-receiver/settings.json
+AudioBridge.exe
