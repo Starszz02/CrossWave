@@ -1,8 +1,15 @@
 # CrossWave
 
-**Low-latency bidirectional audio routing between Android and Windows** — built for listening to Android game and media audio on your laptop's **3.5 mm Jack Earphones** or speakers, streaming laptop audio back to your phone(s), or bridging **Phone → Phone** cleanly.
+**Low-latency bidirectional audio streamer between Android and Windows** — built for listening to Android game and media audio on your laptop's **3.5 mm Jack Earphones** or speakers, streaming laptop audio back to your phone(s), or routing **Phone → Phone** cleanly.
 
 ![CrossWave Midnight Blue Liquid Glass UI](docs/liquid_glass_ui_preview.jpg)
+
+---
+
+## What CrossWave Is & Why I Created It
+
+- **What it is:** A lightweight Android + Windows audio streaming and DSP tool supporting three directions—**Phone → Laptop**, **Laptop → Phone**, and **Phone → Phone**—over USB Cable, Wireless ADB, Wi-Fi PCM, and Bluetooth.
+- **Why I created it:** Wireless Bluetooth headphones add noticeable lag in mobile games, and many phones lack a 3.5 mm headphone jack when you want to use wired **3.5 mm Jack Earphones** plugged into your laptop. I built CrossWave to get **ultra-low-latency wired/wireless phone audio on laptop earphones** (muting the phone speaker while keeping the phone microphone working in-game), plus turn spare phones into Wi-Fi speakers and tune sound live with Gaming & Music EQ.
 
 ---
 
