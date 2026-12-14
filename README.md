@@ -8,8 +8,8 @@
 
 ## What CrossWave Is & Why I Created It
 
-- **What it is:** A lightweight Android + Windows audio streaming and DSP tool supporting three directions—**Phone → Laptop**, **Laptop → Phone**, and **Phone → Phone**—over USB Cable, Wireless ADB, Wi-Fi PCM, and Bluetooth.
-- **Why I created it:** Wireless Bluetooth headphones add noticeable lag in mobile games, and many phones lack a 3.5 mm headphone jack when you want to use wired **3.5 mm Jack Earphones** plugged into your laptop. I built CrossWave to get **ultra-low-latency wired/wireless phone audio on laptop earphones** (muting the phone speaker while keeping the phone microphone working in-game), plus turn spare phones into Wi-Fi speakers and tune sound live with Gaming & Music EQ.
+- **What it is:** A lightweight Android + Windows audio streamer and DSP tool supporting three directions—**Phone → Laptop**, **Phone → Phone**, and **Laptop → Phone**—over USB Cable, Wireless ADB, Wi-Fi PCM, and Bluetooth.
+- **Why I created it:** My primary Type-C phone has **no 3.5 mm headphone jack**, while I already had a **laptop** and an **older phone with a 3.5 mm jack**. Instead of dealing with Bluetooth gaming lag, I built CrossWave to channel my Type-C phone's audio cleanly into those existing devices so I can use wired **3.5 mm Jack Earphones** with ultra-low latency (muting the gaming phone's speaker while keeping its mic active), tune Gaming/Music EQ live, and even use a phone as a wireless laptop speaker.
 
 ---
 
