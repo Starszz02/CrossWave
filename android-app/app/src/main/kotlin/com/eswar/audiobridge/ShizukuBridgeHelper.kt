@@ -110,6 +110,14 @@ class ShizukuBridgeHelper(private val context: Context) {
     try {
       if (!Shizuku.pingBinder()) {
         BridgeState.updateShizukuState(false, "Open Shizuku app and start service first")
+        try {
+          val launch = context.packageManager.getLaunchIntentForPackage("moe.shizuku.privileged.api")
+          if (launch != null) {
+            launch.addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK)
+            context.startActivity(launch)
+          }
+        } catch (_: Throwable) {
+        }
         return
       }
       if (Shizuku.checkSelfPermission() != PackageManager.PERMISSION_GRANTED) {
